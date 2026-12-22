@@ -4,7 +4,7 @@
   <br>
 
   <p align="center">
-    <a href="https://chinmay-dhok.github.io/"><img src="https://img.shields.io/badge/Interactive_Portfolio-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+    <a href="https://chinmaydhok.pages.dev/"><img src="https://img.shields.io/badge/Interactive_Portfolio-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
     <a href="https://chinmay-dhok.github.io/learning/"><img src="https://img.shields.io/badge/CyberSkills_Academy-146c2e?style=for-the-badge&logo=googlescholar&logoColor=white" /></a>
     <a href="mailto:chinmaydhok2013@gmail.com"><img src="https://img.shields.io/badge/Email-2563eb?style=for-the-badge&logo=gmail&logoColor=white" /></a>
     <a href="https://linkedin.com/in/chinmaydhok"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
@@ -38,7 +38,7 @@ I am a security-focused engineering leader with **6+ years of progressive experi
 | 🎓 [**CyberSkills Academy**](https://github.com/chinmay-dhok/learning) · [Live](https://chinmay-dhok.github.io/learning/) | Open, self-paced 12-week Cybersecurity Engineering & GRC Academy + 4-course Cloud Security deep-dive (113 guided hours, interactive labs & simulators). | `HTML/JS` `OWASP` `Terraform` `NIST CSF 2.0` |
 | 📊 [**Risk & Claims Medallion Platform**](https://github.com/chinmay-dhok/marsh-de-interview-bootcamp) · [Live](https://chinmay-dhok.github.io/marsh-de-interview-bootcamp/) | End-to-end Medallion Architecture (Bronze → Silver → Gold), PySpark, FastAPI serving, CI/CD, and interactive 10-module visual academy. | `Python` `PySpark` `FastAPI` `DuckDB` `CI` |
 | 🤖 [**DevFlowBot (AI PR Agent)**](https://github.com/chinmay-dhok/DevFlowBot-Gemini-3-Pro-GitHubPR) | Localized autonomous AI agent turning IMAP email requests into GitHub PRs with human-in-the-loop approval gates. | `Python` `Gemini API` `GitHub` |
-| 🌐 [**Interactive Portfolio**](https://github.com/chinmay-dhok/chinmay-dhok.github.io) · [Live](https://chinmay-dhok.github.io/) | Personal portfolio PWA, resume hub, Strategic Playbook, and Gemini Spark library. | `HTML/CSS/JS` `PWA` `CSP` |
+| 🌐 [**Interactive Portfolio**](https://github.com/chinmay-dhok/chinmay-dhok.github.io) · [Live](https://chinmaydhok.pages.dev/) | Personal portfolio PWA hosted on Cloudflare Pages with custom CSP/HSTS `_headers`, resume hub, Strategic Playbook & Gemini Spark library. | `HTML/CSS/JS` `PWA` `Cloudflare` |
 
 ---
 
