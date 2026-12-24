@@ -18,9 +18,9 @@
 
 ## 🛡️ Executive Summary
 
-I am a full-spectrum **Senior Information Security Analyst & Cloud Architect** with **6+ years of progressive experience**. My career grew hands-on from scaling hybrid infrastructure for **1,500+ users across GCP, Azure, and AWS** into end-to-end ownership across all **four security pillars — Cloud Security, Application Security (VAPT), Code & Supply Chain Security, and GRC & Privacy** — using Python, SQL, Terraform, and AI agents to ship enforceable guardrails.
+I am a full-spectrum **Senior Information Security Analyst & Cloud Architect** with **6+ years of progressive experience**. My career grew hands-on from scaling hybrid infrastructure for a **large global workforce across GCP, Azure, and AWS** into end-to-end ownership across all **four security pillars — Cloud Security, Application Security (VAPT), Code & Supply Chain Security, and GRC & Privacy** — using Python, SQL, Terraform, and AI agents to ship enforceable guardrails.
 
-> **Impact Snapshot:** Analyzed **7,839 simulated GCP SCC attack paths** across **927+ cloud assets** (42 critical findings resolved) · Audited **835+ GitHub repositories** (~700 governed under branch rulesets, 0 active IOCs) · Governed a **125-seat Enterprise AI & CLI deployment** · Harmonized **87 ISMS policies** (+65 SaaS templates) · Delivered clean **ISO 27001:2022**, **SOC 2 Type II**, GDPR, CCPA, PDPA & India **DPDPA** outcomes.
+> **Impact Snapshot:** Reduced simulated GCP SCC attack paths and closed critical findings across multi-cloud environments · Audited **hundreds of GitHub repositories** under standardized branch rulesets (no active compromises) · Governed an **enterprise AI & CLI rollout** · Harmonized **dozens of ISMS policies** · Delivered clean **ISO 27001:2022**, **SOC 2 Type II**, GDPR, CCPA, PDPA & India **DPDPA** outcomes.
 
 ---
 
@@ -42,21 +42,12 @@ I am a full-spectrum **Senior Information Security Analyst & Cloud Architect** w
 
 ---
 
-## 🏗️ Open-Source Security, AI Governance & GRC Toolkits
-
-> *Vendor-neutral, sanitized modules, scanners, schemas, and executive playbooks distilled from production security operations.*
+## 🏗️ Public Security & Automation Toolkits
 
 | Repository | Scope & Deliverables | Focus |
 |---|---|---|
-| 📘 [**CISO & Security Director 10-Pillar Playbook**](https://github.com/chinmay-dhok/ciso-security-director-playbook) | 27 operating guides covering board KPIs, GCP/AWS Zero-Trust, AppSec, IR/BCP, TPRM & CISSP maps + 7 executive CSV registers. | `NIST CSF 2.0` `CIS v8` `ISO 27001` |
-| 🗄️ [**Multi-Tenant GRC SaaS Blueprint**](https://github.com/chinmay-dhok/grc-platform-developer-handoff) | 56 PostgreSQL 16 Row-Level Security (RLS) tables across 7 cross-mapped frameworks + 65 parameterized JSON/DOCX policy generators. | `PostgreSQL RLS` `Python` `GRC` |
-| ⚖️ [**India DPDPA Consent Management Platform**](https://github.com/chinmay-dhok/dpdpa-consent-management-platform) | DPDP Act 2023 CMP architecture: 22-language notices, HMAC consent ledger, CERT-In 6h / DPB 72h clocks & Playwright tracker scanner. | `DPDPA 2023` `Playwright` `Privacy` |
-| 🧠 [**Enterprise AI & Agent Governance Kit**](https://github.com/chinmay-dhok/enterprise-ai-governance-kit) | 3-layer developer AI CLI & MCP access isolation spec, MDM managed policies, BigQuery token guardrails & 30-day idle seat reclaimer. | `AI Security` `MCP` `Python` |
-| 🛡️ [**GCP Zero-Trust Architecture**](https://github.com/chinmay-dhok/GCP-Zero-Trust-Architecture) | Terraform modules for GCP PAM JIT entitlements, GitHub OIDC WIF, UBLA/PAP bucket lockdown & 927-asset SCC remediation runbook. | `Terraform` `GCP PAM` `WIF` |
-| 🔗 [**Supply Chain Security Hardening**](https://github.com/chinmay-dhok/Supply-Chain-Security-Hardening) | Scanners & GitHub Actions gates from auditing 835+ repos: EOL Dockerfile/Node detector, MCP secret scanner & branch ruleset auditor. | `CodeSec` `835+ Repos` `CI/CD` |
 | 🎯 [**Internal VAPT AI Workflow**](https://github.com/chinmay-dhok/vapt-ai-workflow) | Contextual CVSS v3.1 re-rater CLI, OWASP Web/API/Mobile-SDK/CMP checklist, and executive HTML VAPT report template. | `AppSec` `VAPT` `CVSS v3.1` |
-| 🔍 [**Automated Compliance Auditor**](https://github.com/chinmay-dhok/Automated-Compliance-Auditor) | Python 87-policy canonical SLA drift auditor, Chrome extension OAuth risk classifier, and RAG TPRM automation schemas. | `Python` `TPRM` `SOC 2` |
-| 💻 [**Endpoint, TLS & Workspace SecOps Kit**](https://github.com/chinmay-dhok/endpoint-and-tls-secops-kit) | 4 macOS Intune posture collectors, 100-day CA validity multi-cloud TLS monitor, and Google Workspace OAuth scope risk auditor. | `Intune MDM` `TLS` `Workspace` |
+| 🔍 [**Automated Compliance Auditor**](https://github.com/chinmay-dhok/Automated-Compliance-Auditor) | Python policy-consistency drift auditor, Chrome extension OAuth risk classifier, and RAG TPRM automation schemas. | `Python` `TPRM` `SOC 2` |
 
 ---
 
