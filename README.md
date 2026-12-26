@@ -58,7 +58,7 @@ I am a full-spectrum **Senior Information Security Analyst & Cloud Architect** w
 | 📺 [**Ambilight Macro Engine**](https://github.com/chinmay-dhok/ambilight-macro-engine) | Low-latency Android TV real-time screen-sync lighting engine (Widevine L1 DRM pastel fallback + local UDP WiZ + async Cloud Run Tuya v2 backend). | `Kotlin` `FastAPI` `GCP Cloud Run` |
 | 🏸 [**Court Notes v5.0 AI Coach**](https://github.com/chinmay-dhok/court-notes-ai-coach) | Multimodal 2 / 6 / 15 fps badminton video analysis engine computing Shot N-2 attribution, 6-zone court heatmaps, and standalone HTML/A4 PDF coaching reports. | `Python` `FFmpeg` `Multimodal AI` |
 | 🤖 [**DevFlowBot (AI PR Agent)**](https://github.com/chinmay-dhok/DevFlowBot-Gemini-3-Pro-GitHubPR) | Autonomous Gemini workflow turning inbound IMAP requests into QA-checked GitHub Pull Requests with human-in-the-loop approval gates. | `Python` `Gemini API` `GitHub` |
-| 🎨 [**M3 Portfolio Design System v2.0**](https://github.com/chinmay-dhok/design-system) | Reusable Material 3 design tokens, 4-pillar semantic palette, strict-CSP rules, and PDF artifact templates powering `chinmaydhok.com`. | `Design Tokens` `CSS` `M3` |
+| 🎨 [**M3 Portfolio Design System v2.2**](https://github.com/chinmay-dhok/design-system) | Reusable Material 3 design tokens, 4-pillar semantic palette, self-hosted inline SVGs, telemetry dashboard blueprint, and strict-CSP rules powering `chinmaydhok.com`. | `Design Tokens` `CSS` `M3` |
 
 ---
 
