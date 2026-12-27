@@ -38,7 +38,7 @@ I am a full-spectrum **Senior Information Security Analyst & Cloud Architect** w
 |---|---|---|
 | 🌐 [**Interactive Security Portfolio**](https://github.com/chinmay-dhok/chinmay-dhok.github.io) · [**chinmaydhok.com**](https://chinmaydhok.com/) | Flagship M3 security portfolio PWA on Cloudflare Pages with strict CSP (`script-src 'self'`), 4-pillar radar console, Job Prep Studio, 8 Gemini Task blueprints, and live CISA KEV / THN SecBot. | `HTML/CSS/JS` `Cloudflare` `Workers + D1` |
 | 🎓 [**CyberSkills Academy (113 Hrs)**](https://github.com/chinmay-dhok/learning) · [**learning.chinmaydhok.com**](https://learning.chinmaydhok.com/) | Free, self-paced 12-week Cybersecurity Engineering & GRC Academy + 4-course Cloud Security track featuring interactive OWASP, Checkov, SAST, YARA-L, and risk labs. | `OWASP` `Terraform` `NIST CSF 2.0` `SOC 2` |
-| 📊 [**Risk & Claims Medallion Platform**](https://github.com/chinmay-dhok/marsh-de-interview-bootcamp) · [**bootcamp.chinmaydhok.com**](https://bootcamp.chinmaydhok.com/) | End-to-end Medallion Architecture (Bronze → Silver → Gold), PySpark data quality gates, FastAPI serving, CI/CD, and 10-module visual data engineering academy. | `Python` `PySpark` `FastAPI` `SQL` `Docker` |
+| 📊 [**Risk & Claims Medallion Platform**](https://github.com/chinmay-dhok/marsh-de-interview-bootcamp) · [**learning.chinmaydhok.com/data-engineering**](https://learning.chinmaydhok.com/data-engineering/) | End-to-end Medallion Architecture (Bronze → Silver → Gold), PySpark data quality gates, FastAPI serving, CI/CD, and 10-module visual data engineering academy. | `Python` `PySpark` `FastAPI` `SQL` `Docker` |
 
 ---
 
