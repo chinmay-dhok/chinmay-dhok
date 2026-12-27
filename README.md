@@ -62,9 +62,21 @@ I am a full-spectrum **Senior Information Security Analyst & Cloud Architect** w
 
 ---
 
-## 🏅 Verified Certifications (9)
+## 🏅 Verified Certifications &amp; Badges
 
-- ☁️ **Google Cloud Cybersecurity Certificate** *(5 Courses + Event-Driven Automation Skill Badge · Dec 2026)* — [**Verify on Google Skills ↗**](https://www.skills.google/public_profiles/811247a3-b945-4442-bb47-a09a9c6648e4)
+- 💎 **Google Skills — Diamond League · 17,489 Points · 22 Badges** — [**Verify live profile ↗**](https://www.skills.google/public_profiles/811247a3-b945-4442-bb47-a09a9c6648e4)
+  - **Google Cloud Cybersecurity Certificate** *(5 Courses + Event-Driven Messaging &amp; Automation Workflows Skill Badge · Oct–Dec 2026)*
+  - **Google Cloud Agentic AI, ADK, MCP &amp; Model Armor** *(16 Badges · Dec 26–27, 2026)*
+- 🦈 **GitHub Achievement:** Pull Shark (`×2`, Bronze · Dec 2026)
+
+<details>
+<summary><b>View all 16 Agentic AI, ADK, MCP &amp; Model Armor Badges (Dec 2026)</b></summary>
+<br>
+
+- **AI Security &amp; Governance (4):** *Secure Agent Egress with Agent Gateway and Model Armor* · *Model Armor: Securing AI Deployments* · *Google Cloud Agent Governance and Security* · *Secure Enterprise AI Agents*
+- **ADK, MCP &amp; Multi-Agent Engineering (12):** *Use Agent Skills with Multi-Agent Systems* · *Build Collaborative Multi-Agent Systems with ADK &amp; MCP* · *Build and Deploy Agents in Production* · *Build Agent Skills with Google* · *Engineer AI Agents with Agent Development Kit (ADK)* · *Build Your First Agent with Agent Development Kit (ADK)* · *Deploy Your First Agent* · *Manage Agent Memory and State* · *Optimize Agent Behavior* · *Create Your First Gemini Application* · *Enterprise Agents and Use Cases* · *Agent Fundamentals*
+
+</details>
 
 <details>
 <summary><b>View Microsoft Cloud, Identity, Network &amp; Security Certifications (8)</b></summary>
