@@ -37,9 +37,9 @@ I am a full-spectrum **Senior Information Security Analyst & Cloud Architect** w
 | Platform | Description | Stack |
 |---|---|---|
 | 🌐 [**Interactive Security Portfolio**](https://github.com/chinmay-dhok/chinmay-dhok.github.io) · [**chinmaydhok.com**](https://chinmaydhok.com/) | Flagship M3 security portfolio PWA on Cloudflare Pages with strict CSP (`script-src 'self'`), 4-pillar radar console, Job Prep Studio, 8 Gemini Task blueprints, and live CISA KEV / THN SecBot. | `HTML/CSS/JS` `Cloudflare` `Workers + D1` |
-| 🎓 [**CyberSkills Learning Cloud**](https://github.com/chinmay-dhok/learning) · [**learning.chinmaydhok.com**](https://learning.chinmaydhok.com/) | Invite-only Personal Learning Cloud (Cloudflare Access SSO + D1 sync): 12-week Cybersecurity & Cloud Security path, personal track builder, and **12 Free Perks & Certs Hub**. | `OWASP` `Terraform` `NIST CSF 2.0` `CF D1` |
-| 🛡️ [**ISC2 9-Certification Study Studio**](https://github.com/chinmay-dhok/learning) · [**learning.chinmaydhok.com/isc2**](https://learning.chinmaydhok.com/isc2/) | Original interactive exam prep studio aligned to all 9 public ISC2 blueprints (`CC`, `SSCP`, `CISSP`, `CCSP`, `CGRC`, `CSSLP`, `ISSAP`, `ISSEP`, `ISSMP`) — 56 domains, 137 Qs, 134 cards &amp; 5 hands-on labs. | `ISC2` `CISSP` `CCSP` `Strict CSP` |
-| 📊 [**Risk & Claims Medallion Platform**](https://github.com/chinmay-dhok/learning) · [**learning.chinmaydhok.com/data-engineering**](https://learning.chinmaydhok.com/data-engineering/) | End-to-end Medallion Architecture (Bronze → Silver → Gold), PySpark data quality gates, FastAPI serving, CI/CD, and 10-module visual data engineering academy. | `Python` `PySpark` `FastAPI` `SQL` `Docker` |
+| 🎓 [**CyberSkills Learning Cloud**](https://learning.chinmaydhok.com/) *(Private · Invite-Only)* | Invite-only Personal Learning Cloud (Cloudflare Access SSO + D1 sync): 12-week Cybersecurity & Cloud Security path, personal track builder, and **12 Free Perks & Certs Hub**. | `OWASP` `Terraform` `NIST CSF 2.0` `CF D1` |
+| 🛡️ [**ISC2 9-Certification Study Studio**](https://learning.chinmaydhok.com/isc2/) *(Private · Invite-Only)* | Original interactive exam prep studio aligned to all 9 public ISC2 blueprints (`CC`, `SSCP`, `CISSP`, `CCSP`, `CGRC`, `CSSLP`, `ISSAP`, `ISSEP`, `ISSMP`) — 56 domains, 137 Qs, 134 cards &amp; 5 hands-on labs. | `ISC2` `CISSP` `CCSP` `Strict CSP` |
+| 📊 [**Risk & Claims Medallion Platform**](https://learning.chinmaydhok.com/data-engineering/) *(Private · Invite-Only)* | End-to-end Medallion Architecture (Bronze → Silver → Gold), PySpark data quality gates, FastAPI serving, CI/CD, and 10-module visual data engineering academy. | `Python` `PySpark` `FastAPI` `SQL` `Docker` |
 
 ---
 
@@ -98,6 +98,5 @@ I am a full-spectrum **Senior Information Security Analyst & Cloud Architect** w
 <br>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=chinmay-dhok&show_icons=true&theme=transparent&hide_border=true&title_color=0ea5e9&icon_color=0ea5e9&text_color=64748b" height="150" alt="GitHub Stats" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=chinmay-dhok&theme=transparent&hide_border=true&title_color=0ea5e9&text_color=64748b&sideNums=64748b&sideLabels=64748b&ring=0ea5e9&fire=2563eb&currStreakLabel=0ea5e9&currStreakNum=64748b" height="150" alt="GitHub Streak" />
 </div>
