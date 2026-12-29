@@ -38,6 +38,7 @@ I am a full-spectrum **Senior Information Security Analyst & Cloud Architect** w
 |---|---|---|
 | 🌐 [**Interactive Security Portfolio**](https://github.com/chinmay-dhok/chinmay-dhok.github.io) · [**chinmaydhok.com**](https://chinmaydhok.com/) | Flagship M3 security portfolio PWA on Cloudflare Pages with strict CSP (`script-src 'self'`), 4-pillar radar console, Job Prep Studio, 8 Gemini Task blueprints, and live CISA KEV / THN SecBot. | `HTML/CSS/JS` `Cloudflare` `Workers + D1` |
 | 🎓 [**CyberSkills Academy (113 Hrs)**](https://github.com/chinmay-dhok/learning) · [**learning.chinmaydhok.com**](https://learning.chinmaydhok.com/) | Free, self-paced 12-week Cybersecurity Engineering & GRC Academy + 4-course Cloud Security track featuring interactive OWASP, Checkov, SAST, YARA-L, and risk labs. | `OWASP` `Terraform` `NIST CSF 2.0` `SOC 2` |
+| 🛡️ [**ISC2 9-Certification Study Studio**](https://github.com/chinmay-dhok/learning) · [**learning.chinmaydhok.com/isc2**](https://learning.chinmaydhok.com/isc2/) | Original interactive exam prep studio aligned to all 9 public ISC2 blueprints (`CC`, `SSCP`, `CISSP`, `CCSP`, `CGRC`, `CSSLP`, `ISSAP`, `ISSEP`, `ISSMP`) — 56 domains, 137 Qs, 134 cards &amp; 5 hands-on labs. | `ISC2` `CISSP` `CCSP` `Strict CSP` |
 | 📊 [**Risk & Claims Medallion Platform**](https://github.com/chinmay-dhok/marsh-de-interview-bootcamp) · [**learning.chinmaydhok.com/data-engineering**](https://learning.chinmaydhok.com/data-engineering/) | End-to-end Medallion Architecture (Bronze → Silver → Gold), PySpark data quality gates, FastAPI serving, CI/CD, and 10-module visual data engineering academy. | `Python` `PySpark` `FastAPI` `SQL` `Docker` |
 
 ---
@@ -67,6 +68,7 @@ I am a full-spectrum **Senior Information Security Analyst & Cloud Architect** w
 - 💎 **Google Skills — Diamond League · 17,489 Points · 22 Badges** — [**Verify live profile ↗**](https://www.skills.google/public_profiles/811247a3-b945-4442-bb47-a09a9c6648e4)
   - **Google Cloud Cybersecurity Certificate** *(5 Courses + Event-Driven Messaging &amp; Automation Workflows Skill Badge · Oct–Dec 2026)*
   - **Google Cloud Agentic AI, ADK, MCP &amp; Model Armor** *(16 Badges · Dec 26–27, 2026)*
+- 🛡️ **ISC2 Candidate** *(Active Member/Candidate Track · Dec 2026 – Dec 2027)* — [**ISC2 9-Cert Study Studio ↗**](https://learning.chinmaydhok.com/isc2/)
 - 🦈 **GitHub Achievement:** Pull Shark (`×2`, Bronze · Dec 2026)
 
 <details>
