@@ -1,0 +1,45 @@
+name: Update Activity SVG
+
+on:
+  schedule:
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+
+env:
+  DO_NOT_TRACK: "1"
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Setup Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      - name: Regenerate dual-theme activity SVGs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/generate_activity_svg.py --login chinmay-dhok
+
+      - name: Validate SVG & README hygiene
+        run: python3 scripts/check_hygiene.py
+
+      - name: Commit updated activity SVGs if changed
+        run: |
+          if git diff --quiet assets/activity-dark.svg assets/activity-light.svg; then
+            echo "Activity SVGs unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/activity-dark.svg assets/activity-light.svg
+          git commit -m "chore(activity): refresh self-hosted contribution SVGs [skip ci]"
+          git push

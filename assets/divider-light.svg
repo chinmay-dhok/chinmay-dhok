@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 12" width="900" height="12" role="img" aria-labelledby="t d" fill="none">
+  <title id="t">Section divider</title>
+  <desc id="d">Spectrum hairline divider (light mode)</desc>
+  <defs><linearGradient id="fspec" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#ea4335"/><stop offset="30%" stop-color="#d93b7a"/><stop offset="64%" stop-color="#8b3fe6"/><stop offset="100%" stop-color="#4285f4"/></linearGradient></defs>
+  <rect x="180" y="5" width="540" height="2" rx="1" fill="url(#fspec)" opacity="0.85"/>
+</svg>
