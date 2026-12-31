@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 214" width="900" height="214" role="img" aria-labelledby="t d" fill="none">
+  <title id="t">Chinmay Dhok — Senior Information Security Analyst</title>
+  <desc id="d">Architectural dark-mode hero banner for Chinmay Dhok covering CloudSec, AppSec, CodeSec, GRC, Privacy, and AI SecOps.</desc>
+  <defs>
+    <linearGradient id="spec" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#ea4335"/><stop offset="30%" stop-color="#d93b7a"/><stop offset="64%" stop-color="#8b3fe6"/><stop offset="100%" stop-color="#4285f4"/></linearGradient>
+    <radialGradient id="ga" cx="84%" cy="32%" r="42%">
+      <stop offset="0%" stop-color="#4285f4" stop-opacity="0.14"/>
+      <stop offset="60%" stop-color="#8b3fe6" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#0a0b0d" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rim" x1="10" y1="8" x2="54" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4285f4"/>
+      <stop offset="52%" stop-color="#8b3fe6"/>
+      <stop offset="100%" stop-color="#d93b7a"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="14" y1="10" x2="50" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1e2940" stop-opacity="0.96"/>
+      <stop offset="50%" stop-color="#131622" stop-opacity="0.98"/>
+      <stop offset="100%" stop-color="#0b0d14" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="spark" x1="24" y1="20" x2="40" y2="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#93c5fd"/>
+      <stop offset="55%" stop-color="#c4b5fd"/>
+      <stop offset="100%" stop-color="#f9a8d4"/>
+    </linearGradient>
+    <clipPath id="cardClip"><rect x="0.5" y="0.5" width="899" height="213" rx="24"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect x="0.5" y="0.5" width="899" height="213" rx="24" fill="#0a0b0d"/>
+    <rect x="0.5" y="0.5" width="899" height="213" rx="24" fill="url(#ga)"/>
+
+    <!-- Subtle radar orbital hairlines echoing chinmaydhok.com -->
+    <circle cx="776" cy="105" r="118" stroke="rgba(138,180,248,0.14)" stroke-width="1" stroke-dasharray="3 6"/>
+    <circle cx="776" cy="105" r="82" stroke="rgba(138,180,248,0.14)" stroke-width="1"/>
+    <circle cx="776" cy="105" r="56" stroke="rgba(255,255,255,0.10)" stroke-width="1"/>
+
+    <!-- Orbital pillar nodes -->
+    <circle cx="718" cy="46" r="4" fill="#8ab4f8"/>
+    <circle cx="852" cy="84" r="3.5" fill="#f28b82"/>
+    <circle cx="820" cy="176" r="3.5" fill="#81c995"/>
+    <circle cx="696" cy="126" r="3" fill="#fdd663"/>
+
+    <!-- Shield-spark brand emblem from icons/logo.svg -->
+    <g transform="translate(734, 63) scale(1.3125)">
+      <rect width="64" height="64" rx="16" fill="#0d1018"/>
+      <path d="M32 10L50 17.5V31.5C50 42.8 42.2 50.6 32 54C21.8 50.6 14 42.8 14 31.5V17.5L32 10Z" fill="url(#glass)" stroke="url(#rim)" stroke-width="2.2" stroke-linejoin="round"/>
+      <path d="M32 15.5L44.5 20.8V31.1C44.5 39.2 38.9 44.9 32 47.7C25.1 44.9 19.5 39.2 19.5 31.1V20.8L32 15.5Z" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+      <path d="M32 20.5L35.2 28.2L43 31.4L35.2 34.6L32 42.3L28.8 34.6L21 31.4L28.8 28.2L32 20.5Z" fill="url(#spark)"/>
+    </g>
+
+    <!-- Monospace eyebrow kicker -->
+    <circle cx="44" cy="48" r="3.5" fill="#81c995"/>
+    <text x="56" y="52" fill="#8ab4f8" font-family="'Google Sans Code','SF Mono',ui-monospace,Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" font-weight="600" letter-spacing="1.4">SENIOR INFORMATION SECURITY ANALYST · INDIA</text>
+
+    <!-- Primary Display Name -->
+    <text x="42" y="110" fill="#f2f3f5" font-family="'Google Sans Flex','Google Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="48" font-weight="700" letter-spacing="-1.4">Chinmay Dhok</text>
+
+    <!-- 1-Line Positioning -->
+    <text x="44" y="142" fill="#a3a9b2" font-family="'Google Sans Flex','Google Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="16.5" font-weight="500">CloudSec · AppSec · CodeSec · GRC &amp; Privacy · Hands-On AI Builder</text>
+
+    <!-- Quiet micro-meta strip -->
+    <text x="44" y="172" fill="#8e96a3" font-family="'Google Sans Code','SF Mono',ui-monospace,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" letter-spacing="0.3">GCP · AZURE · AWS   /   ISO 27001 &amp; SOC 2   /   ZERO-TRUST &amp; AI SECOPS</text>
+
+    <!-- Signature 2px 4-stop spectrum rule -->
+    <rect x="42" y="198" width="816" height="2.5" rx="1.25" fill="url(#spec)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="899" height="213" rx="24" stroke="rgba(255,255,255,0.10)" stroke-width="1"/>
+</svg>
