@@ -40,7 +40,7 @@ I am a full-spectrum **Senior Information Security Analyst & Cloud Architect** w
 |---|---|---|
 | 🌐 [**Interactive Security Portfolio**](https://github.com/chinmay-dhok/chinmay-dhok.github.io) · [**chinmaydhok.com**](https://chinmaydhok.com/) | Flagship M3 security portfolio PWA on Cloudflare Pages with strict CSP (`script-src 'self'`), 4-pillar radar console, Job Prep Studio, 8 Gemini Task blueprints, and live CISA KEV / THN SecBot. | `HTML/CSS/JS` `Cloudflare` `Workers + D1` |
 | 🧭 [**Chinmay Ecosystem OS**](https://app.chinmaydhok.com/) | Installable Ecosystem Command Center PWA unifying live endpoint telemetry, Zero-Trust dashboards, security reports, IAM consoles, and instant `⌘K` workspace search. | `PWA` `Strict CSP` `Cloudflare Pages` |
-| 📡 [**Live Ecosystem Status Monitor**](https://github.com/chinmay-dhok/status) · [**status.chinmaydhok.com**](https://status.chinmaydhok.com/) | Automated 24/7 uptime, HTTP response, and latency telemetry monitor probing all 8 public &amp; Zero-Trust ecosystem endpoints every 30 minutes. | `Python` `GitHub Actions` `Strict CSP` |
+| 📡 [**Live Ecosystem Status Monitor**](https://github.com/chinmay-dhok/status) · [**status.chinmaydhok.com**](https://status.chinmaydhok.com/) | Automated 24/7 uptime, HTTP response, and latency telemetry monitor probing all 8 public &amp; Zero-Trust ecosystem endpoints every 15 minutes via a dedicated `status-data` orphan branch. | `Python` `GitHub Actions` `Strict CSP` |
 | 🎓 [**CyberSkills Learning Cloud**](https://learning.chinmaydhok.com/) *(Private · Invite-Only)* | Invite-only Personal Learning Cloud (Cloudflare Access SSO + D1 sync): 12-week Cybersecurity & Cloud Security path, personal track builder, and **12 Free Perks & Certs Hub**. | `OWASP` `Terraform` `NIST CSF 2.0` `CF D1` |
 | 🛡️ [**ISC2 9-Certification Study Studio**](https://learning.chinmaydhok.com/isc2/) *(Private · Invite-Only)* | Original interactive exam prep studio aligned to all 9 public ISC2 blueprints (`CC`, `SSCP`, `CISSP`, `CCSP`, `CGRC`, `CSSLP`, `ISSAP`, `ISSEP`, `ISSMP`) — 56 domains, 137 Qs, 134 cards &amp; 5 hands-on labs. | `ISC2` `CISSP` `CCSP` `Strict CSP` |
 | 📊 [**Risk & Claims Medallion Platform**](https://learning.chinmaydhok.com/data-engineering/) *(Private · Invite-Only)* | End-to-end Medallion Architecture (Bronze → Silver → Gold), PySpark data quality gates, FastAPI serving, CI/CD, and 10-module visual data engineering academy. | `Python` `PySpark` `FastAPI` `SQL` `Docker` |
@@ -53,6 +53,7 @@ I am a full-spectrum **Senior Information Security Analyst & Cloud Architect** w
 |---|---|---|
 | 🎯 [**Internal VAPT AI Workflow**](https://github.com/chinmay-dhok/vapt-ai-workflow) | Contextual CVSS v3.1 re-rater CLI, OWASP Web/API/Mobile-SDK/CMP checklist, and executive HTML VAPT report template. | `AppSec` `VAPT` `CVSS v3.1` |
 | 🔍 [**Automated Compliance Auditor**](https://github.com/chinmay-dhok/Automated-Compliance-Auditor) | Python policy-consistency drift auditor, Chrome extension OAuth risk classifier, and RAG TPRM automation schemas. | `Python` `TPRM` `SOC 2` |
+| 🛡️ [**Zero-Telemetry Security &amp; A11y CI (`.github`)**](https://github.com/chinmay-dhok/.github) | Reusable GitHub Actions workflows for Gitleaks, Trivy, Semgrep, workflow-pinning, and headless-Chrome `390px`/`1440px` Layout &amp; WCAG AA QA gates across all ecosystem repos. | `GitHub Actions` `Playwright` `SecOps` |
 
 ---
 
@@ -63,7 +64,7 @@ I am a full-spectrum **Senior Information Security Analyst & Cloud Architect** w
 | 📺 [**Ambilight Macro Engine**](https://github.com/chinmay-dhok/ambilight-macro-engine) | Low-latency Android TV real-time screen-sync lighting engine (Widevine L1 DRM pastel fallback + local UDP WiZ + async Cloud Run Tuya v2 backend). | `Kotlin` `FastAPI` `GCP Cloud Run` |
 | 🏸 [**Court Notes v5.0 AI Coach**](https://github.com/chinmay-dhok/court-notes-ai-coach) | Multimodal 2 / 6 / 15 fps badminton video analysis engine computing Shot N-2 attribution, 6-zone court heatmaps, and standalone HTML/A4 PDF coaching reports. | `Python` `FFmpeg` `Multimodal AI` |
 | 🤖 [**DevFlowBot (AI PR Agent)**](https://github.com/chinmay-dhok/DevFlowBot-Gemini-3-Pro-GitHubPR) | Autonomous Gemini workflow turning inbound IMAP requests into QA-checked GitHub Pull Requests with human-in-the-loop approval gates. | `Python` `Gemini API` `GitHub` |
-| 🎨 [**Agentic M3 Design System v3.1**](https://github.com/chinmay-dhok/design-system) | Canonical `DESIGN.md` + `SKILL.md` (`Google Sans Flex` &amp; `Google Sans Code`, WCAG AA `#0b57d0` tokens, progressive View Transitions, 9-dot Ecosystem Switcher, and strict-CSP rules) powering `chinmaydhok.com`. | `DESIGN.md` `CSS` `M3` |
+| 🎨 [**Agentic M3 Design System v3.1**](https://github.com/chinmay-dhok/design-system) | Canonical `DESIGN.md`, `SKILL.md`, and auto-synced `dist/` strict-CSP `ecosystem-ui` bundle (`Google Sans Flex` &amp; `Google Sans Code`, WCAG AA `#0b57d0` tokens, View Transitions, and 9-dot Ecosystem Switcher) powering `chinmaydhok.com`. | `DESIGN.md` `CSS` `M3` |
 
 ---
 
