@@ -5,7 +5,9 @@
 
   <p align="center">
     <a href="https://chinmaydhok.com/"><img src="https://img.shields.io/badge/chinmaydhok.com-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+    <a href="https://app.chinmaydhok.com/"><img src="https://img.shields.io/badge/Chinmay_Ecosystem_OS-0b57d0?style=for-the-badge&logo=pwa&logoColor=white" /></a>
     <a href="https://learning.chinmaydhok.com/"><img src="https://img.shields.io/badge/CyberSkills_Academy_(113h)-146c2e?style=for-the-badge&logo=googlescholar&logoColor=white" /></a>
+    <a href="https://status.chinmaydhok.com/"><img src="https://img.shields.io/badge/Live_Status_(24%2F7)-137333?style=for-the-badge&logo=statuspage&logoColor=white" /></a>
     <a href="https://www.skills.google/public_profiles/811247a3-b945-4442-bb47-a09a9c6648e4"><img src="https://img.shields.io/badge/Google_Cloud_Cybersecurity-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" /></a>
     <a href="https://linkedin.com/in/chinmaydhok"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
     <a href="mailto:chinmaydhok2013@gmail.com"><img src="https://img.shields.io/badge/Email-2563eb?style=for-the-badge&logo=gmail&logoColor=white" /></a>
@@ -37,6 +39,8 @@ I am a full-spectrum **Senior Information Security Analyst & Cloud Architect** w
 | Platform | Description | Stack |
 |---|---|---|
 | 🌐 [**Interactive Security Portfolio**](https://github.com/chinmay-dhok/chinmay-dhok.github.io) · [**chinmaydhok.com**](https://chinmaydhok.com/) | Flagship M3 security portfolio PWA on Cloudflare Pages with strict CSP (`script-src 'self'`), 4-pillar radar console, Job Prep Studio, 8 Gemini Task blueprints, and live CISA KEV / THN SecBot. | `HTML/CSS/JS` `Cloudflare` `Workers + D1` |
+| 🧭 [**Chinmay Ecosystem OS**](https://app.chinmaydhok.com/) | Installable Ecosystem Command Center PWA unifying live endpoint telemetry, Zero-Trust dashboards, security reports, IAM consoles, and instant `⌘K` workspace search. | `PWA` `Strict CSP` `Cloudflare Pages` |
+| 📡 [**Live Ecosystem Status Monitor**](https://github.com/chinmay-dhok/status) · [**status.chinmaydhok.com**](https://status.chinmaydhok.com/) | Automated 24/7 uptime, HTTP response, and latency telemetry monitor probing all 8 public &amp; Zero-Trust ecosystem endpoints every 30 minutes. | `Python` `GitHub Actions` `Strict CSP` |
 | 🎓 [**CyberSkills Learning Cloud**](https://learning.chinmaydhok.com/) *(Private · Invite-Only)* | Invite-only Personal Learning Cloud (Cloudflare Access SSO + D1 sync): 12-week Cybersecurity & Cloud Security path, personal track builder, and **12 Free Perks & Certs Hub**. | `OWASP` `Terraform` `NIST CSF 2.0` `CF D1` |
 | 🛡️ [**ISC2 9-Certification Study Studio**](https://learning.chinmaydhok.com/isc2/) *(Private · Invite-Only)* | Original interactive exam prep studio aligned to all 9 public ISC2 blueprints (`CC`, `SSCP`, `CISSP`, `CCSP`, `CGRC`, `CSSLP`, `ISSAP`, `ISSEP`, `ISSMP`) — 56 domains, 137 Qs, 134 cards &amp; 5 hands-on labs. | `ISC2` `CISSP` `CCSP` `Strict CSP` |
 | 📊 [**Risk & Claims Medallion Platform**](https://learning.chinmaydhok.com/data-engineering/) *(Private · Invite-Only)* | End-to-end Medallion Architecture (Bronze → Silver → Gold), PySpark data quality gates, FastAPI serving, CI/CD, and 10-module visual data engineering academy. | `Python` `PySpark` `FastAPI` `SQL` `Docker` |
@@ -59,7 +63,7 @@ I am a full-spectrum **Senior Information Security Analyst & Cloud Architect** w
 | 📺 [**Ambilight Macro Engine**](https://github.com/chinmay-dhok/ambilight-macro-engine) | Low-latency Android TV real-time screen-sync lighting engine (Widevine L1 DRM pastel fallback + local UDP WiZ + async Cloud Run Tuya v2 backend). | `Kotlin` `FastAPI` `GCP Cloud Run` |
 | 🏸 [**Court Notes v5.0 AI Coach**](https://github.com/chinmay-dhok/court-notes-ai-coach) | Multimodal 2 / 6 / 15 fps badminton video analysis engine computing Shot N-2 attribution, 6-zone court heatmaps, and standalone HTML/A4 PDF coaching reports. | `Python` `FFmpeg` `Multimodal AI` |
 | 🤖 [**DevFlowBot (AI PR Agent)**](https://github.com/chinmay-dhok/DevFlowBot-Gemini-3-Pro-GitHubPR) | Autonomous Gemini workflow turning inbound IMAP requests into QA-checked GitHub Pull Requests with human-in-the-loop approval gates. | `Python` `Gemini API` `GitHub` |
-| 🎨 [**Agentic M3 Design System v3.0**](https://github.com/chinmay-dhok/design-system) | Google Sans Flex &amp; Code tokens, floating capsule nav, obsidian/alabaster architectural bands, telemetry blueprints, and strict-CSP rules powering `chinmaydhok.com`. | `Design Tokens` `CSS` `M3` |
+| 🎨 [**Agentic M3 Design System v3.1**](https://github.com/chinmay-dhok/design-system) | Canonical `DESIGN.md` + `SKILL.md` (`Google Sans Flex` &amp; `Google Sans Code`, WCAG AA `#0b57d0` tokens, progressive View Transitions, 9-dot Ecosystem Switcher, and strict-CSP rules) powering `chinmaydhok.com`. | `DESIGN.md` `CSS` `M3` |
 
 ---
 
